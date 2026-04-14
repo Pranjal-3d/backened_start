@@ -16,3 +16,37 @@
     "express": "^5.2.1"
   }
 }
+
+# README
+
+## Project Title
+
+backened
+
+## Description
+
+A basic app to deploy.
+
+## Installation
+
+To install the dependencies, run:
+
+```
+npm install
+```
+
+## Usage
+
+To start the application, run:
+
+```
+npm start
+```
+
+## Author
+
+Pranjal
+
+## License
+
+ISC
